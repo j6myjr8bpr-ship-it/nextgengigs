@@ -288,6 +288,22 @@
     "source": "WeWorkRemotely"
   },
   {
+    "id": "https://weworkremotely.com/remote-jobs/proarch-data-platform-architect",
+    "title": "ProArch: Data Platform Architect",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/proarch-data-platform-architect",
+    "date": "Wed, 11 Nov 2026 17:01:01 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/proarch-business-system-analyst",
+    "title": "ProArch: Business System Analyst",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/proarch-business-system-analyst",
+    "date": "Wed, 11 Nov 2026 17:00:59 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
     "id": "https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer",
     "title": "Lemon.io: Senior Magento Developer",
     "company": "Azienda Tech",
@@ -381,22 +397,6 @@
     "company": "Azienda Tech",
     "link": "https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer",
     "date": "Thu, 05 Nov 2026 13:22:33 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
-    "title": "Secure Privacy: Senior Full-Stack Web Developer (.NET/C#/MongoDB/Angular/Redux) – AI-First, with GDPR Experience",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
-    "date": "Thu, 05 Nov 2026 12:39:27 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer",
-    "title": "Toptal: ML Inference Engineer – Terminal-Bench Task Designer",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer",
-    "date": "Wed, 04 Nov 2026 21:41:56 +0000",
     "source": "WeWorkRemotely"
   }
 ]
