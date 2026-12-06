@@ -1,5 +1,381 @@
 [
   {
+    "id": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-applied-ai",
+    "title": "ZoomInfo Technologies LLC: Principal Software Engineer (Applied AI)",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-applied-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sat, 05 Dec 2026 06:02:21 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering",
+    "title": "Reddit: Front End Software Engineer, Consumer Engineering",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Fri, 04 Dec 2026 18:31:55 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer",
+    "title": "Databricks: Forward Deployed Engineer",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Fri, 04 Dec 2026 18:31:32 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior",
+    "title": "ZoomInfo Technologies LLC: Web Designer: AI-Native (Mid or Senior)",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Wed, 02 Dec 2026 18:33:15 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d",
+    "title": "Clover Health: Senior Software Engineer (R&D)",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Wed, 02 Dec 2026 06:03:51 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible",
+    "title": "Smartsheet: Sr. Software Engineer II, AI Experience (Remote Eligible)",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Wed, 02 Dec 2026 06:02:44 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/bybit-vip-relationship-manager-korea",
+    "title": "Bybit: VIP Relationship Manager, Korea",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/bybit-vip-relationship-manager-korea?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Wed, 02 Dec 2026 06:02:09 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/affirm-implementation-specialist-i",
+    "title": "Affirm: Implementation Specialist I",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/affirm-implementation-specialist-i?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Wed, 02 Dec 2026 06:01:46 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-emerging-markets",
+    "title": "OKX: VIP Relationship Manager, Emerging Markets",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-emerging-markets?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Tue, 01 Dec 2026 18:32:26 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/bybit-vip-relationship-manager-cis-region",
+    "title": "Bybit: VIP Relationship Manager, CIS Region",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/bybit-vip-relationship-manager-cis-region?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Tue, 01 Dec 2026 06:03:05 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/bybit-tradfi-solution-expert",
+    "title": "Bybit: TradFi Solution Expert",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/bybit-tradfi-solution-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Tue, 01 Dec 2026 06:03:05 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-general-manager-southeast-asia",
+    "title": "OKX: General Manager, Southeast Asia",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-general-manager-southeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Tue, 01 Dec 2026 06:01:53 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-r-d-canada",
+    "title": "Clover Health: Senior Software Developer (R&D) - Canada",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-r-d-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Tue, 01 Dec 2026 06:01:15 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/bybit-senior-learning-development-director",
+    "title": "Bybit: Senior Learning & Development Director",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/bybit-senior-learning-development-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Mon, 30 Nov 2026 18:33:54 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-tokenized-securities-venue-americas",
+    "title": "OKX: Senior Compliance Manager, Tokenized Securities Venue (Americas)",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-tokenized-securities-venue-americas?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Mon, 30 Nov 2026 18:33:00 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/bybit-principal-security-operation-engineer",
+    "title": "Bybit: Principal Security Operation Engineer",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/bybit-principal-security-operation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Mon, 30 Nov 2026 06:02:17 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/bybit-payment-bd-lead",
+    "title": "Bybit: Payment BD Lead",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/bybit-payment-bd-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Mon, 30 Nov 2026 06:02:17 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/bybit-governance-intern-business-manager",
+    "title": "Bybit: Governance Intern / Business Manager",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/bybit-governance-intern-business-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sun, 29 Nov 2026 18:33:08 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-derivatives-trade-reporting",
+    "title": "OKX: Senior Compliance Manager, Derivatives Trade Reporting",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-derivatives-trade-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sun, 29 Nov 2026 18:31:55 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-analyst",
+    "title": "OKX: Senior Compliance Analyst",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sun, 29 Nov 2026 18:31:47 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads",
+    "title": "OKX: Senior AI Creative Innovator (Paid Ads)",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sun, 29 Nov 2026 06:01:44 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/bybit-fiat-payment-operations-specialist-brazil",
+    "title": "Bybit: [Fiat] Payment Operations Specialist - Brazil",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/bybit-fiat-payment-operations-specialist-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sat, 28 Nov 2026 18:31:13 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible",
+    "title": "Smartsheet: Software Engineer II, AI Experience (Remote Eligible)",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sat, 28 Nov 2026 06:00:59 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-mlro-indonesia",
+    "title": "OKX: MLRO, Indonesia",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-mlro-indonesia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sat, 28 Nov 2026 06:00:59 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-institutional-relationship-management",
+    "title": "OKX: Institutional Relationship Management",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-institutional-relationship-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sat, 28 Nov 2026 06:00:46 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting-1",
+    "title": "OKX: Head of Tax Information Reporting",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Fri, 27 Nov 2026 18:32:08 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting",
+    "title": "OKX: Head of Tax Information Reporting",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Fri, 27 Nov 2026 18:31:59 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/bybit-employee-experience-director",
+    "title": "Bybit: Employee Experience Director",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/bybit-employee-experience-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Thu, 26 Nov 2026 18:33:07 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-community-manager",
+    "title": "OKX: Community Manager",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-community-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Thu, 26 Nov 2026 18:31:42 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-head-of-marketing-compliance",
+    "title": "OKX: Head of Marketing Compliance",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-head-of-marketing-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Thu, 26 Nov 2026 18:31:42 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/bybit-country-manager-germany",
+    "title": "Bybit: Country Manager, Germany",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/bybit-country-manager-germany?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Wed, 25 Nov 2026 18:32:43 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/metamask-senior-software-engineer-assets",
+    "title": "MetaMask: Senior Software Engineer: Assets",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/metamask-senior-software-engineer-assets?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Wed, 25 Nov 2026 18:31:45 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/modern-health-consultant-relations-manager",
+    "title": "Modern Health: Consultant Relations Manager",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/modern-health-consultant-relations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Wed, 25 Nov 2026 06:02:45 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-head-of-eea-legal-deputy-general-counsel",
+    "title": "OKX: Head of EEA Legal, Deputy General Counsel",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-head-of-eea-legal-deputy-general-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Wed, 25 Nov 2026 06:02:06 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-head-of-compliance-mlro-nigeria",
+    "title": "OKX: Head of Compliance & MLRO - Nigeria",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-head-of-compliance-mlro-nigeria?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Wed, 25 Nov 2026 06:02:06 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads-campaign-manager",
+    "title": "Reddit: Frontend Engineer, Ads Campaign Manager",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads-campaign-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Mon, 23 Nov 2026 18:32:28 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/elation-health-staff-software-engineer",
+    "title": "Elation Health: Staff Software Engineer",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/elation-health-staff-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Mon, 23 Nov 2026 18:30:56 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans",
+    "title": "Upstart: Frontend Software Engineer, Personal Loans",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Mon, 23 Nov 2026 06:00:57 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible",
+    "title": "Smartsheet: Sr. Software Engineer I (Remote Eligible)",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sun, 22 Nov 2026 18:32:04 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-compliance-manager-mlro-el-salvador",
+    "title": "OKX: Compliance Manager (MLRO), El Salvador",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-compliance-manager-mlro-el-salvador?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sun, 22 Nov 2026 18:31:25 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-compliance-analyst-senior-compliance-analyst-special-investigations",
+    "title": "OKX: Compliance Analyst / Senior Compliance Analyst (Special Investigations)",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-compliance-analyst-senior-compliance-analyst-special-investigations?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sun, 22 Nov 2026 18:31:25 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-associate-general-counsel",
+    "title": "OKX: Associate General Counsel",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-associate-general-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sun, 22 Nov 2026 06:02:33 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/okx-affiliate-manager",
+    "title": "OKX: Affiliate Manager",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/okx-affiliate-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sun, 22 Nov 2026 06:02:29 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/wrike-senior-product-builder-talent-pool",
+    "title": "Wrike: Senior Product Builder - Talent Pool",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/wrike-senior-product-builder-talent-pool?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Sat, 21 Nov 2026 06:03:00 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/bybit-country-manager",
+    "title": "Bybit: Country Manager",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/bybit-country-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Fri, 20 Nov 2026 18:32:29 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/bybit-compliance-officer-mlro",
+    "title": "Bybit: Compliance Officer/MLRO",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/bybit-compliance-officer-mlro?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Fri, 20 Nov 2026 18:32:19 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/bybit-client-services-analyst-swedish",
+    "title": "Bybit: Client Services Analyst - Swedish",
+    "company": "Azienda Tech",
+    "link": "https://weworkremotely.com/remote-jobs/bybit-client-services-analyst-swedish?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "date": "Fri, 20 Nov 2026 06:00:50 +0000",
+    "source": "WeWorkRemotely"
+  },
+  {
     "id": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang",
     "title": "Careerflow.ai: Code Reviewer - Golang",
     "company": "Azienda Tech",
@@ -21,182 +397,6 @@
     "company": "Azienda Tech",
     "link": "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
     "date": "Mon, 16 Nov 2026 15:09:29 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers",
-    "title": "Movement Labs: Senior Data Engineers",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Sun, 15 Nov 2026 17:00:43 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native",
-    "title": "Life360: Senior Software Engineer, Verticals (AI Native)",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Sat, 14 Nov 2026 17:00:42 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/think-academy-us-1-on-1-elementary-math-tutor-remote-in-us",
-    "title": "Think Academy US: 1 on 1 Elementary Math Tutor (Remote in US)",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/think-academy-us-1-on-1-elementary-math-tutor-remote-in-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Sat, 14 Nov 2026 17:00:40 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/wevote-managing-editor-volunteer",
-    "title": "WeVote: Managing Editor (Volunteer)",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/wevote-managing-editor-volunteer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Fri, 13 Nov 2026 21:41:10 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/wevote-newsletter-team-co-lead",
-    "title": "WeVote: Newsletter Team Co-Lead",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/wevote-newsletter-team-co-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Fri, 13 Nov 2026 21:41:10 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/wevote-financial-controller-1",
-    "title": "WeVote: Financial Controller 1",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/wevote-financial-controller-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Fri, 13 Nov 2026 21:41:10 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/rhondos-inc-director-solutions-engineering",
-    "title": "RHONDOS Inc: Director, Solutions Engineering",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/rhondos-inc-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Fri, 13 Nov 2026 15:58:19 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract",
-    "title": "Crazy Maple Studio: AI-Assisted Story Writer (1099 Contract)",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Fri, 13 Nov 2026 15:58:18 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer",
-    "title": "V4C.ai: Databricks QA Engineer",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Fri, 13 Nov 2026 15:58:13 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/boulevard-staff-software-engineer-ecosystem",
-    "title": "Boulevard: Staff Software Engineer, Ecosystem",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/boulevard-staff-software-engineer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Fri, 13 Nov 2026 15:58:11 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting",
-    "title": "Sezzle: Data Engineer II, Credit Reporting",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Wed, 11 Nov 2026 17:01:13 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting",
-    "title": "Sezzle: Senior Data Engineer, Credit Reporting",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Wed, 11 Nov 2026 17:01:11 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/university-of-the-people-adjunct-instructor-multiple-disciplines",
-    "title": "University of the People: Adjunct Instructor - Multiple Disciplines",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/university-of-the-people-adjunct-instructor-multiple-disciplines?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Wed, 11 Nov 2026 17:01:10 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor",
-    "title": "Changing Lives Productions LLC: Assistant Editor",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Wed, 11 Nov 2026 17:01:06 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/proarch-data-platform-architect",
-    "title": "ProArch: Data Platform Architect",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/proarch-data-platform-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Wed, 11 Nov 2026 17:01:01 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/proarch-business-system-analyst",
-    "title": "ProArch: Business System Analyst",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/proarch-business-system-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Wed, 11 Nov 2026 17:00:59 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer",
-    "title": "Lemon.io: Senior Magento Developer",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "date": "Wed, 11 Nov 2026 16:41:48 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert",
-    "title": "Toptal: CAD scripting Expert",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Mon, 09 Nov 2026 13:57:42 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo",
-    "title": "Exa: Support Engineer, PAYGO",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Sun, 08 Nov 2026 17:00:43 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator",
-    "title": "OneImaging: Cloud Systems Administrator",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Sat, 07 Nov 2026 17:01:12 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer",
-    "title": "OpenTrain AI: Full-Stack Engineer",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Fri, 06 Nov 2026 20:13:18 +0000",
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer",
-    "title": "Karat: Software Engineer Interviewer",
-    "company": "Azienda Tech",
-    "link": "https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "date": "Fri, 06 Nov 2026 18:27:52 +0000",
     "source": "WeWorkRemotely"
   }
 ]
